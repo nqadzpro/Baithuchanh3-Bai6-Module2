@@ -1,0 +1,1 @@
+Compiler chọn phương thức theo kiểu của biến tham chiếu (compile time), nên Order o2 = new ExpressOrder(); calc.calculate(o2); sẽ gọi calculate(Order) và trả về 15000
